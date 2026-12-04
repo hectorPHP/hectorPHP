@@ -36,7 +36,6 @@ Actualmente estoy ampliando mis conocimientos en React, Laravel y desarrollo de 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **Herramientas y diseño**
 
@@ -50,7 +49,7 @@ Actualmente estoy ampliando mis conocimientos en React, Laravel y desarrollo de 
 
 | Proyecto | Descripción | Tecnologías y áreas |
 | :--- | :--- | :--- |
-| [**Costa Regia Boats**](https://costaregiaboats.es/) | Web para un negocio de alquiler de embarcaciones con selección de paquetes, reservas y flujo de pago. | JavaScript, Bootstrap, Firebase, Stripe |
+| [**Costa Regia Boats**](https://costaregiaboats.es/) | Web para un negocio de alquiler de embarcaciones con selección de paquetes, reservas y flujo de pago. | JavaScript, Bootstrap, MySQL, Stripe |
 | **JavaFit** | Proyecto académico colaborativo de gestión de fitness, usuarios y datos. | Java, POO, SQL |
 | **Comunica+** | Propuesta de hackathon para prevenir y comunicar incidencias de acoso escolar mediante una plataforma accesible. | Accesibilidad, UX/UI, diseño de arquitectura |
 | **Arena-Link** | Proyecto colaborativo de diseño de una plataforma para encontrar compañeros de videojuegos. | Figma, prototipado, diseño responsive |
