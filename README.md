@@ -50,7 +50,7 @@ Actualmente estoy ampliando mis conocimientos en React, Laravel y desarrollo de 
 | Proyecto | Descripción | Tecnologías y áreas |
 | :--- | :--- | :--- |
 | [**Costa Regia Boats**](https://costaregiaboats.es/) | Web para un negocio de alquiler de embarcaciones con selección de paquetes, reservas y flujo de pago. | JavaScript, Bootstrap, MySQL, Stripe |
-| **JavaFit** | Proyecto académico colaborativo de gestión de fitness, usuarios y datos. | Java, POO, SQL |
+| **JavaFit** | Aplicación web de fitness con gestión de usuarios y seguridad. | PHP, JavaScript, gestión de usuarios y seguridad web |
 | **Comunica+** | Propuesta de hackathon para prevenir y comunicar incidencias de acoso escolar mediante una plataforma accesible. | Accesibilidad, UX/UI, diseño de arquitectura |
 | **Arena-Link** | Proyecto colaborativo de diseño de una plataforma para encontrar compañeros de videojuegos. | Figma, prototipado, diseño responsive |
 
