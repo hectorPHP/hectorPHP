@@ -51,7 +51,7 @@ Actualmente estoy ampliando mis conocimientos en React, Laravel y desarrollo de 
 | :--- | :--- | :--- |
 | [**Costa Regia Boats**](https://costaregiaboats.es/) | Web para un negocio de alquiler de embarcaciones con selección de paquetes, reservas y flujo de pago. | JavaScript, Bootstrap, MySQL, Stripe |
 | **JavaFit** | Aplicación web de fitness con gestión de usuarios y seguridad. | PHP, JavaScript, gestión de usuarios y seguridad web |
-| **Comunica+** | Propuesta de hackathon para prevenir y comunicar incidencias de acoso escolar mediante una plataforma accesible. | Accesibilidad, UX/UI, diseño de arquitectura |
+| **Comunica+** | Propuesta de hackathon para prevenir y comunicar incidencias de acoso escolar mediante una plataforma accesible, diseñada para escalar e integrarse con Moodle (Aules). | Accesibilidad, UX/UI, diseño de arquitectura, integración con Moodle |
 | **Arena-Link** | Proyecto colaborativo de diseño de una plataforma para encontrar compañeros de videojuegos. | Figma, prototipado, diseño responsive |
 
 ## Formación y objetivos
